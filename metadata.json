@@ -1,0 +1,6 @@
+{
+  "name": "Ironline Athletic",
+  "description": "Architectural strength and performance training club featuring interactive 3D equipment models, athlete biomechanics, training disciplines, membership plans, and member feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
